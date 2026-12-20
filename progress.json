@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:50:13.643Z",
+  "generated_at": "2026-12-20T17:26:52.728Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -260,6 +260,19 @@
       "last_pushed_at": "2026-12-20T16:50:13.584Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:how-many-typos": {
+      "kind": "intuition",
+      "id": "how-many-typos",
+      "title": "How many typos?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/how-many-typos",
+      "path": "intuition/how-many-typos-how-many-typos",
+      "first_solved_at": "2026-12-20T17:26:52.714Z",
+      "last_pushed_at": "2026-12-20T17:26:52.714Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
