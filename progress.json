@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:40:11.436Z",
+  "generated_at": "2026-12-20T16:50:13.643Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -245,6 +245,19 @@
       "path": "intuition/nearest-neighbour-which-fruit-is-it",
       "first_solved_at": "2026-12-20T16:40:10.305Z",
       "last_pushed_at": "2026-12-20T16:40:10.305Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:shared-interests": {
+      "kind": "intuition",
+      "id": "shared-interests",
+      "title": "Shared interests",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/shared-interests",
+      "path": "intuition/shared-interests-shared-interests",
+      "first_solved_at": "2026-12-20T16:50:13.584Z",
+      "last_pushed_at": "2026-12-20T16:50:13.584Z",
       "language": "python",
       "lines": 10
     }
